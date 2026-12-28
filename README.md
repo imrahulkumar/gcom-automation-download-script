@@ -44,7 +44,7 @@ Export both cameras for multiple dates:
 
 That opens four browser windows: CAM5 and CAM6 for each date.
 
-To run only one camera, use `--camera 5` or `--camera 6`:
+If you do not pass a `--camera` flag, the script runs both CAM5 and CAM6 for every date. To run only one camera, use `--camera 5` or `--camera 6`:
 
 ```powershell
 .\run_cpplus.ps1 --date 2026-12-27 --camera 5
